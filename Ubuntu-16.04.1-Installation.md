@@ -20,3 +20,7 @@ Follow the instructions at [Digital Ocean](https://www.digitalocean.com/communit
     git clone https://github.com/mitre/node-cqm-engine.git
     cd node-cqm-engine
     npm install
+
+## Get the measure bundle
+
+TODO: Need to publish modified measure bundle.

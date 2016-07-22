@@ -14,3 +14,9 @@ Follow the instructions at [Digital Ocean](https://www.digitalocean.com/communit
 
     sudo apt-get install nodejs
     sudo apt-get install npm
+
+## Clone the code and pull its dependencies
+
+    git clone https://github.com/mitre/node-cqm-engine.git
+    cd node-cqm-engine
+    npm install

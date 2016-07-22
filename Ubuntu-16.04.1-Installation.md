@@ -1,3 +1,16 @@
 # Install instructions for Ubuntu 16.04.1
 
 These instructions will show you how to install the eCQM calculation services on Ubuntu.
+
+## Install MongoDB
+
+Follow the instructions at [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04).
+
+## Install redis
+
+    sudo apt-get install redis-server
+
+## Install node.js
+
+    sudo apt-get install nodejs
+    sudo apt-get install npm

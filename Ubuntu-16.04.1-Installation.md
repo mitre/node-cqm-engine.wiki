@@ -21,13 +21,14 @@ Follow the instructions at [Digital Ocean](https://www.digitalocean.com/communit
     cd node-cqm-engine
     npm install
 
-## Get the measure bundle
+## Load the measure bundle
 
+    nodejs load_bundle.js -b PATH_TO_BUNDLE/bundle.zip
+
+Where PATH_TO_BUNDLE is the path to the measure bundle.
 TODO: Need to publish modified measure bundle.
 
 ## Run the back end
 
     nodejs qr_monitor.js
-    nodejs calculation_job.js -b PATH_TO_BUNDLE/bundle.zip
-
-Where PATH_TO_BUNDLE is the path to the measure bundle.
+    nodejs calculation_job.js 

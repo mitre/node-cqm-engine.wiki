@@ -26,6 +26,7 @@ Follow the instructions at [Digital Ocean](https://www.digitalocean.com/communit
     nodejs load_bundle.js -b PATH_TO_BUNDLE/bundle.zip
 
 Where PATH_TO_BUNDLE is the path to the measure bundle.
+
 TODO: Need to publish modified measure bundle.
 
 ## Run the back end
